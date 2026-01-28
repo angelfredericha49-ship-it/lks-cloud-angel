@@ -1,0 +1,18 @@
+# CloudApp - LKS Cloud Computing 2026
+
+**Informasi Peserta:**
+* **Nama:** Angel Fredericha
+* **Asal Sekolah:** SMK Anwarul Maliki
+* **Bidang Lomba:** Cloud Computing
+
+## Deskripsi Aplikasi
+Aplikasi ini adalah portal informasi sederhana yang mendemonstrasikan kemampuan:
+1. **Responsive Design:** Tampilan rapi di HP maupun Laptop (CSS).
+2. **API Integration:** Mengambil kutipan secara real-time (JavaScript Fetch).
+3. **Data Persistence:** Menyimpan catatan di browser (LocalStorage).
+4. **Monitoring:** Sistem logging pada browser console.
+
+## Teknologi yang Digunakan
+* HTML5, CSS3, & JavaScript (Vanilla)
+* GitHub (Version Control)
+* Vercel (Cloud Deployment)
